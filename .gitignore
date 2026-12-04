@@ -1,0 +1,22 @@
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+.gradle/
+build/
+local.properties
+.idea/
+.DS_Store
+app/google-services.json
+
+# PlatformIO / Arduino
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+
+# Archivos del sistema
+Thumbs.db
